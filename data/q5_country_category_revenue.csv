@@ -1,0 +1,177 @@
+"Country","CategoryName","total_orders","total_revenue"
+"USA","Beverages",2088,12624830.97
+"France","Beverages",1743,11096480.22
+"Germany","Beverages",1703,10532773.62
+"Brazil","Beverages",1516,9372860.7
+"USA","Confections",2112,9349262.1
+"USA","Meat/Poultry",1907,9128203.43
+"USA","Dairy Products",2044,8045651.45
+"France","Confections",1755,7885686.57
+"USA","Condiments",2063,7778291.33
+"France","Meat/Poultry",1625,7671041.34
+"Germany","Confections",1707,7575299.31
+"Germany","Meat/Poultry",1577,7464468.4
+"UK","Beverages",1130,7072668.85
+"USA","Seafood",2076,7039411.52
+"France","Dairy Products",1709,6755134.38
+"Brazil","Confections",1538,6742110.41
+"France","Condiments",1728,6671174.33
+"Brazil","Meat/Poultry",1398,6644290.66
+"Germany","Dairy Products",1692,6553378.25
+"Germany","Condiments",1691,6385207.24
+"France","Seafood",1742,6010177.24
+"Brazil","Dairy Products",1497,5916605.25
+"Brazil","Condiments",1504,5737521.91
+"Germany","Seafood",1702,5695694.6
+"Mexico","Beverages",829,5141503.5
+"Brazil","Seafood",1520,5096656.03
+"UK","Confections",1113,4999994.7
+"UK","Meat/Poultry",1021,4944445.84
+"Spain","Beverages",786,4942149.7
+"USA","Produce",1862,4603827.73
+"UK","Dairy Products",1104,4401412.85
+"UK","Condiments",1111,4177433.58
+"USA","Grains/Cereals",1951,4032086.31
+"Venezuela","Beverages",657,4021277.6
+"France","Produce",1574,3859527.11
+"UK","Seafood",1128,3748832.13
+"Germany","Produce",1516,3721613.36
+"Mexico","Confections",832,3592653.98
+"Spain","Meat/Poultry",733,3562275.27
+"Mexico","Meat/Poultry",758,3533142.59
+"Spain","Confections",793,3510037.52
+"France","Grains/Cereals",1641,3374084.56
+"Brazil","Produce",1341,3360736.77
+"Germany","Grains/Cereals",1609,3267332.05
+"Mexico","Dairy Products",810,3213055.3
+"Mexico","Condiments",824,3159825.7
+"Spain","Dairy Products",774,3116478.4
+"Spain","Condiments",784,3044556.5
+"Argentina","Beverages",473,3001807.5
+"Brazil","Grains/Cereals",1431,2930997.55
+"Venezuela","Confections",657,2897517.22
+"Canada","Beverages",466,2844654.06
+"Venezuela","Meat/Poultry",595,2789420.14
+"Italy","Beverages",462,2759436.69
+"Mexico","Seafood",818,2757260.52
+"Spain","Seafood",790,2617499.05
+"Venezuela","Dairy Products",648,2587118.46
+"UK","Produce",995,2467438.55
+"Venezuela","Condiments",648,2359225.75
+"Venezuela","Seafood",656,2147385.85
+"UK","Grains/Cereals",1052,2147028.3
+"Canada","Confections",474,2139470.68
+"Argentina","Confections",480,2118040.66
+"Argentina","Meat/Poultry",433,2091290.39
+"Austria","Beverages",330,2077468.8
+"Italy","Meat/Poultry",421,2076032.6
+"Italy","Confections",469,2075624.39
+"Switzerland","Beverages",323,2048643.98
+"Canada","Meat/Poultry",428,2045222.93
+"Belgium","Beverages",300,2037453.93
+"Denmark","Beverages",301,2003486.2
+"Portugal","Beverages",322,1966890.9
+"","Beverages",315,1960206.75
+"Sweden","Beverages",318,1935128
+"Finland","Beverages",292,1917604.4
+"Italy","Dairy Products",459,1890748.14
+"Canada","Dairy Products",461,1844026.27
+"Mexico","Produce",750,1823377.85
+"Canada","Condiments",469,1781478.07
+"Spain","Produce",704,1770560.75
+"Argentina","Dairy Products",466,1765362.8
+"Italy","Condiments",459,1741835.82
+"Argentina","Condiments",471,1706956.9
+"Argentina","Seafood",472,1607281.86
+"Mexico","Grains/Cereals",777,1581463
+"Canada","Seafood",463,1565621.84
+"Italy","Seafood",471,1558853.49
+"Austria","Confections",323,1494304.93
+"Spain","Grains/Cereals",743,1459941.06
+"Switzerland","Confections",327,1450641.15
+"Denmark","Confections",305,1446327.29
+"","Confections",308,1445053.86
+"Austria","Meat/Poultry",300,1408939.46
+"Switzerland","Meat/Poultry",302,1402420.87
+"Belgium","Confections",302,1386137.85
+"Portugal","Confections",326,1382493.34
+"","Meat/Poultry",280,1381944.5
+"Sweden","Confections",308,1372532.16
+"Finland","Confections",301,1371104.37
+"Denmark","Meat/Poultry",282,1367956.85
+"Venezuela","Produce",574,1365775.2
+"Portugal","Meat/Poultry",298,1354014.28
+"Sweden","Meat/Poultry",289,1336937.09
+"","Dairy Products",300,1315826.8
+"Belgium","Meat/Poultry",275,1296618.51
+"Austria","Dairy Products",330,1289987.44
+"Switzerland","Dairy Products",323,1282424.13
+"Finland","Meat/Poultry",285,1275803.1
+"Denmark","Dairy Products",296,1274759.8
+"Portugal","Dairy Products",312,1260042
+"Venezuela","Grains/Cereals",608,1257191.75
+"Switzerland","Condiments",317,1243853.7
+"Belgium","Dairy Products",300,1223103.6
+"Austria","Condiments",323,1222580.29
+"Denmark","Condiments",308,1218947.4
+"Sweden","Dairy Products",296,1214191.95
+"Finland","Dairy Products",298,1200876.31
+"","Condiments",304,1189611.5
+"Portugal","Condiments",326,1181324.89
+"Finland","Condiments",294,1151944.6
+"Belgium","Condiments",294,1148062
+"Sweden","Condiments",303,1124439.75
+"","Seafood",314,1105653.13
+"Denmark","Seafood",295,1092928.28
+"Austria","Seafood",320,1074179.75
+"Canada","Produce",427,1070713.7
+"Switzerland","Seafood",333,1066868.56
+"Portugal","Seafood",322,1057940.11
+"Italy","Produce",419,1028419.85
+"Finland","Seafood",287,1027708.35
+"Sweden","Seafood",311,1026255.66
+"Belgium","Seafood",295,1023503.9
+"Argentina","Produce",438,1014076.4
+"Poland","Beverages",164,976108.5
+"Argentina","Grains/Cereals",437,928750.25
+"Ireland","Beverages",160,915102.07
+"Norway","Beverages",150,914647.25
+"Canada","Grains/Cereals",439,910479.9
+"Italy","Grains/Cereals",443,869782.25
+"","Produce",282,748406.25
+"Ireland","Confections",158,716924.64
+"Ireland","Meat/Poultry",144,711715.17
+"Austria","Produce",286,706595.27
+"Switzerland","Produce",303,706249.3
+"Norway","Meat/Poultry",140,704878.15
+"Portugal","Produce",295,702049.17
+"Poland","Confections",160,698515.88
+"Denmark","Produce",267,694170.65
+"Belgium","Produce",263,691562.15
+"Poland","Meat/Poultry",148,690086.4
+"Norway","Confections",147,688070.05
+"Sweden","Produce",273,673954.8
+"Finland","Produce",269,671521.91
+"Ireland","Dairy Products",162,648070.11
+"Austria","Grains/Cereals",312,634228.2
+"Portugal","Grains/Cereals",305,630663.65
+"Switzerland","Grains/Cereals",315,622286.85
+"Belgium","Grains/Cereals",281,619318.5
+"Poland","Dairy Products",158,617603
+"Sweden","Grains/Cereals",278,616259.75
+"Denmark","Grains/Cereals",289,609798.25
+"Norway","Dairy Products",142,602260.1
+"","Grains/Cereals",292,598668.5
+"Norway","Condiments",144,594320.6
+"Poland","Condiments",159,593926.45
+"Finland","Grains/Cereals",280,593443.75
+"Ireland","Condiments",158,582608.47
+"Norway","Seafood",147,545581.29
+"Ireland","Seafood",161,533256.56
+"Poland","Seafood",157,523054.44
+"Ireland","Produce",137,346633.61
+"Poland","Produce",140,339351.55
+"Norway","Produce",132,334557.95
+"Norway","Grains/Cereals",136,306935.25
+"Poland","Grains/Cereals",142,299819
+"Ireland","Grains/Cereals",149,277971.65

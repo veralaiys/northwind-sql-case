@@ -1,0 +1,10 @@
+"EmployeeID","employee_name","total_orders","total_revenue","revenue_rank","gap_to_next_rank"
+4,"Margaret Peacock",69871,51488395.2,1,""
+5,"Steven Buchanan",69868,51386459.1,2,-101936.09
+3,"Janet Leverling",68246,50445573.76,3,-940885.34
+1,"Nancy Davolio",67619,49659423.23,4,-786150.53
+7,"Robert King",67361,49651899.3,5,-7523.93
+8,"Laura Callahan",67401,49281136.81,6,-370762.5
+6,"Michael Suyama",66190,49139966.56,7,-141170.25
+9,"Anne Dodsworth",66362,49019678.44,8,-120288.12
+2,"Andrew Fuller",66365,48314100.77,9,-705577.67
